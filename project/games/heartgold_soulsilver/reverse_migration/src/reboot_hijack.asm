@@ -14,7 +14,7 @@ push {r0-r2}
 @ copy payload to ununsed space
 adr r0,_data
 ldr r1,_dest
-mov r2,#0x44
+mov r2,#0x4C
 swi 0xb
 
 @ rewire reboot to call function in unused space
